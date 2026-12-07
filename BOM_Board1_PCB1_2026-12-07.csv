@@ -1,17 +1,16 @@
 No.	Quantity	Comment	Designator	Footprint	Value	Manufacturer Part	Manufacturer	Supplier Part	Supplier	Category	JLCPCB Price	LCSC Price	LCSC Link
-1	50	22pF	C1,C2	CAP-TH_L5.8-W2.4-P2.54-D0.6	22pF	CC1H220KA1EDCH4B1100	Dersonic(德尔创)	C2832510	LCSC	Capacitors:Through Hole Ceramic Capacitors	0.0169	0.8400	https://www.lcsc.com/product-detail/C2832510.html
-2	50	10uF	C3	CAP-TH_BD5.0-P2.00-D0.8-FD	10uF	KS106M050D07RR0VH2FP0	Chengx(承兴)	C45669	LCSC	Capacitors:Aluminum Electrolytic Capacitors - Leaded	0.0202	1.0100	https://www.lcsc.com/product-detail/C45669.html
-3	10	100nF	C4,C5,C6,C7	CAP-TH_L8.5-W5.0-P5.00-D1.2	100nF	CT4-0805B104K500F3	FH(风华)	C84772	LCSC	Capacitors:Multilayer Ceramic Capacitors MLCC - Leaded	0.0360	0.3600	https://www.lcsc.com/product-detail/C84772.html
-4	10	2.54-2*3	H1	HDR-TH_6P-P2.54-V-R2-C3-S2.54_A2541WV-2X3P	2.54-2*3	ZHOURI(洲日)	C5116479	LCSC	Connectors:Pin Headers	0.0603	0.6000	https://www.lcsc.com/product-detail/C5116479.html
-5	10	333-2SURD/S530-A3	LED1	LED-TH_BD5.9-P2.54-RD_RED	333-2SURD/S530-A3	EVERLIGHT(亿光)	C87271	LCSC	Optoelectronics:LED Indication - Discrete	0.0290	0.2900	https://www.lcsc.com/product-detail/C87271.html
-6	5	2.54-1*8P Female Header	P1,P2	HDR-TH_8P-P2.54-V-F	2.54-1*8P Female Header	BOOMELE(博穆精密)	C27438	LCSC	Connectors:Female Headers	0.1223	0.6100	https://www.lcsc.com/product-detail/C27438.html
-7	100	10kΩ	R1	RES-TH_BD2.7-L6.2-P10.20-D0.4	10kΩ	MF1/4W-10K±1%-ST52	VO(翔胜)	C2903232	LCSC	Resistors:Through Hole Resistors	0.0095	0.9500	https://www.lcsc.com/product-detail/C2903232.html
-8	50	330Ω	R2	RES-TH_BD2.4-L6.3-P10.30-D0.6	330Ω	RD 1/4W 330R J T/B A1	Tyohm(幸亚电阻)	C433729	LCSC	Resistors:Through Hole Resistors	0.0093	0.4700	https://www.lcsc.com/product-detail/C433729.html
-9	1	ATMEGA328P-PU	U1	DIP-28_L34.6-W7.3-P2.54-LS10.2-BL	ATMEGA328P-PU	MICROCHIP(美国微芯)	C33901	LCSC	Embedded Processors & Controllers:Microcontrollers (MCU/MPU/SOC)	2.4922	2.4900	https://www.lcsc.com/product-detail/C33901.html
-10	5	DB128L-5.08-2P-GN-S	U3	CONN-TH_2P-P5.08_DB128L-5.08-2P	DB128L-5.08-2P-GN-S	DORABO(地博电气)	C395868	LCSC	Connectors:Screw Terminal Blocks	0.1990	1.0000	https://www.lcsc.com/product-detail/C395868.html
-11	5	L7805CV	U4	TO-220-3_L10.0-W4.5-P2.54-L	L7805CV	GOODWORK(固得沃克)	C6430948	LCSC	Power Management (PMIC):Voltage Regulators - Linear, Low Drop Out (LDO) Regulators	0.2279	1.1400	https://www.lcsc.com/product-detail/C6430948.html
-12	5	16MHz	X1	HC-49US_L11.5-W4.5-P4.88	16MHz	XIHCELNANF-16MHZ	TAITIEN(泰艺电子)	C295075	LCSC	Crystals, Oscillators, Resonators:Crystals	0.1340	0.6700	https://www.lcsc.com/product-detail/C295075.html
-13	1	Merchandise Discount	DISC1	-	Discount	-	-	-	LCSC	Discount	-0.2100	0.1000	https://www.lcsc.com/
-14	1	PCB Fabrication	PCB1	-	PCB	-	-	-	JLCPCB	PCB	7.5000	7.5000	https://jlcpcb.com/
-15	1	USBasp AVR ISP Programmer	PROG1	-	USBasp	-	-	-	LCSC	Programmer	4.5000	4.5000	https://www.lcsc.com/
-	1	Total		-	-	Total	-	-	-	-	-	-	22.5300	https://www.lcsc.com/
+1	50	22pF	C1,C2	CAP-TH_L5.8-W2.4-P2.54-D0.6	22pF	CC1H220KA1EDCH4B1100	Dersonic(德尔创)	C2832510	LCSC	Capacitors:Through Hole Ceramic Capacitors		0.8400	https://www.lcsc.com/product-detail/C2832510.html
+2	50	10uF	C3	CAP-TH_BD5.0-P2.00-D0.8-FD	10uF	KS106M050D07RR0VH2FP0	Chengx(承兴)	C45669	LCSC	Capacitors:Aluminum Electrolytic Capacitors - Leaded		1.0100	https://www.lcsc.com/product-detail/C45669.html
+3	10	100nF	C4,C5,C6,C7	CAP-TH_L8.5-W5.0-P5.00-D1.2	100nF	CT4-0805B104K500F3	FH(风华)	C84772	LCSC	Capacitors:Multilayer Ceramic Capacitors MLCC - Leaded		0.3600	https://www.lcsc.com/product-detail/C84772.html
+4	10	2.54-2*3	H1	HDR-TH_6P-P2.54-V-R2-C3-S2.54_A2541WV-2X3P	2.54-2*3	ZHOURI(洲日)	C5116479	LCSC	Connectors:Pin Headers		0.6000	https://www.lcsc.com/product-detail/C5116479.html
+5	10	333-2SURD/S530-A3	LED1	LED-TH_BD5.9-P2.54-RD_RED	333-2SURD/S530-A3	EVERLIGHT(亿光)	C87271	LCSC	Optoelectronics:LED Indication - Discrete		0.2900	https://www.lcsc.com/product-detail/C87271.html
+6	5	2.54-1*8P Female Header	P1,P2	HDR-TH_8P-P2.54-V-F	2.54-1*8P Female Header	BOOMELE(博穆精密)	C27438	LCSC	Connectors:Female Headers		0.6100	https://www.lcsc.com/product-detail/C27438.html
+7	100	10kΩ	R1	RES-TH_BD2.7-L6.2-P10.20-D0.4	10kΩ	MF1/4W-10K±1%-ST52	VO(翔胜)	C2903232	LCSC	Resistors:Through Hole Resistors		0.9500	https://www.lcsc.com/product-detail/C2903232.html
+8	50	330Ω	R2	RES-TH_BD2.4-L6.3-P10.30-D0.6	330Ω	RD 1/4W 330R J T/B A1	Tyohm(幸亚电阻)	C433729	LCSC	Resistors:Through Hole Resistors		0.4700	https://www.lcsc.com/product-detail/C433729.html
+9	1	ATMEGA328P-PU	U1	DIP-28_L34.6-W7.3-P2.54-LS10.2-BL	ATMEGA328P-PU	MICROCHIP(美国微芯)	C33901	LCSC	Embedded Processors & Controllers:Microcontrollers (MCU/MPU/SOC)		2.4900	https://www.lcsc.com/product-detail/C33901.html
+10	5	DB128L-5.08-2P-GN-S	U3	CONN-TH_2P-P5.08_DB128L-5.08-2P	DB128L-5.08-2P-GN-S	DORABO(地博电气)	C395868	LCSC	Connectors:Screw Terminal Blocks		1.0000	https://www.lcsc.com/product-detail/C395868.html
+11	5	L7805CV	U4	TO-220-3_L10.0-W4.5-P2.54-L	L7805CV	GOODWORK(固得沃克)	C6430948	LCSC	Power Management (PMIC):Voltage Regulators - Linear, Low Drop Out (LDO) Regulators		1.1400	https://www.lcsc.com/product-detail/C6430948.html
+12	5	16MHz	X1	HC-49US_L11.5-W4.5-P4.88	16MHz	XIHCELNANF-16MHZ	TAITIEN(泰艺电子)	C295075	LCSC	Crystals, Oscillators, Resonators:Crystals		0.6700	https://www.lcsc.com/product-detail/C295075.html
+13	1	PCB Fabrication	PCB1	-	PCB	-	-	-	JLCPCB	PCB		7.5000	https://jlcpcb.com/
+14	1	USBasp AVR ISP Programmer	PROG1	-	USBasp	-	-	-	LCSC	Programmer		4.5000	https://www.lcsc.com/
+	1	Total		-	-	Total	-	-	-	-		22.4400	https://www.lcsc.com/
