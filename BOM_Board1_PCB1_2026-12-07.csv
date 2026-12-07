@@ -13,5 +13,4 @@ No.	Quantity	Comment	Designator	Footprint	Value	Manufacturer Part	Manufacturer	S
 12	1	16MHz	X1	HC-49US_L11.5-W4.5-P4.88	16MHz	XIHCELNANF-16MHZ	TAITIEN(泰艺电子)	C295075	LCSC	Crystals, Oscillators, Resonators:Crystals	0.1126	0.1126	https://www.lcsc.com/product-detail/C295075.html
 13	1	PCB Fabrication	PCB1	-	PCB	-	-	-	JLCPCB	PCB	7.5000	7.5000	https://jlcpcb.com/
 14	1	USBasp AVR ISP Programmer	PROG1	-	USBasp	-	-	-	LCSC	Programmer	4.5000	4.5000	https://www.lcsc.com/
-15	1	Shipping	SHIP1	-	Shipping	-	-	-	LCSC	Shipping	5.0000	5.0000	https://www.lcsc.com/
-	1	Total		-	-	Total	-	-	-	-	-	-	20.5828	https://www.lcsc.com/
+	1	Total		-	-	Total	-	-	-	-	-	-	15.5828	https://www.lcsc.com/
