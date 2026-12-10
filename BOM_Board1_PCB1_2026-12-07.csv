@@ -11,6 +11,6 @@ No.	Quantity	Comment	Designator	Footprint	Value	Manufacturer Part	Manufacturer	S
 10	5	DB128L-5.08-2P-GN-S	U3	CONN-TH_2P-P5.08_DB128L-5.08-2P	DB128L-5.08-2P-GN-S	DB128L-5.08-2P-GN-S	DORABO(地博电气)	C395868	LCSC	Connectors:Screw Terminal Blocks		1.0000	https://www.lcsc.com/product-detail/C395868.html
 11	5	L7805CV	U4	TO-220-3_L10.0-W4.5-P2.54-L	L7805CV	L7805CV	GOODWORK(固得沃克)	C6430948	LCSC	Power Management (PMIC):Voltage Regulators - Linear, Low Drop Out (LDO) Regulators		1.1400	https://www.lcsc.com/product-detail/C6430948.html
 12	5	16MHz	X1	HC-49US_L11.5-W4.5-P4.88	16MHz	XIHCELNANF-16MHZ	TAITIEN(泰艺电子)	C295075	LCSC	Crystals, Oscillators, Resonators:Crystals		0.6700	https://www.lcsc.com/product-detail/C295075.html
-13	1	PCB Fabrication	PCB1	-	PCB	PCB	JLCPCB	PCB1	JLCPCB	PCB		7.5000	https://jlcpcb.com/
+13	5	PCB Fabrication	PCB1	-	PCB	PCB	JLCPCB	PCB1	JLCPCB	PCB		5.5000	https://jlcpcb.com/
 14	1	USBasp AVR ISP Programmer	PROG1	-	USBasp	USBasp	LCSC	PROG1	LCSC	Programmer		4.5000	https://www.lcsc.com/
-	1	Total		-	-	Total	-	-	-	-	-		22.4400	https://www.lcsc.com/
+	1	Total		-	-	Total	-	-	-	-	-		20.4400	https://www.lcsc.com/
